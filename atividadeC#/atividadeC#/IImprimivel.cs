@@ -1,0 +1,4 @@
+﻿interface IImprimivel
+{
+    void Imprimir();
+}

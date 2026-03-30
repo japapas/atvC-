@@ -1,0 +1,7 @@
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\bin\Debug\atividadeC#.exe.config
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\bin\Debug\atividadeC#.exe
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\bin\Debug\atividadeC#.pdb
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\obj\Debug\atividadeC#.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\obj\Debug\atividadeC#.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\obj\Debug\atividadeC#.exe
+C:\Users\Usuario\source\repos\atividadeC#\atividadeC#\obj\Debug\atividadeC#.pdb
